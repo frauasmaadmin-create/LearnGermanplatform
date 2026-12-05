@@ -1,0 +1,8 @@
+{
+  "name": "Deutsch mit Frau Asma | Learn German Online & In-Person",
+  "description": "German language learning platform for Frau Asma. Learn German with interactive lessons, conversational practice, and tailored courses from A1 to B2.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
